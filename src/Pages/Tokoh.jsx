@@ -10,7 +10,7 @@ const allTokohData = [
     role: "Proklamator & Presiden RI-1",
     shortDesc: "Sang orator ulung, penyusun dan pembaca teks Proklamasi.",
     description: "Tokoh sentral pergerakan. Ia mengusulkan Pancasila, menjadi Ketua PPKI, menyusun teks proklamasi di rumah Maeda, dan membacakannya pada 17 Agustus 1945.",
-    image: "public/soekarno.jpg",
+    image: "/soekarno.jpg",
     quote: "Beri aku 10 pemuda niscaya akan kuguncangkan dunia."
   },
   {
@@ -20,7 +20,7 @@ const allTokohData = [
     role: "Proklamator & Wapres RI-1",
     shortDesc: "Pendamping setia Bung Karno & Bapak Koperasi.",
     description: "Tokoh golongan tua yang mendampingi Soekarno. Ia ikut menyusun dan menandatangani teks proklamasi atas nama bangsa Indonesia.",
-    image: "public/Moh-Hatta.jpg",
+    image: "/Moh-Hatta.jpg",
     quote: "Indonesia merdeka bukan tujuan akhir, melainkan sasaran."
   },
   // BPUPKI
@@ -31,7 +31,7 @@ const allTokohData = [
     role: "Ketua BPUPKI",
     shortDesc: "Pemimpin sidang perumusan dasar negara.",
     description: "Ketua BPUPKI yang membuka sidang dengan pertanyaan fundamental: 'Apa dasar negara Indonesia yang akan kita bentuk?'.",
-    image: "public/dr-radjiman.jpg",
+    image: "/dr-radjiman.jpg",
     quote: "-"
   },
   {
@@ -41,7 +41,7 @@ const allTokohData = [
     role: "Perumus Dasar Negara",
     shortDesc: "Pengusul 5 asas dasar negara.",
     description: "Sastrawan dan ahli hukum yang mengusulkan lima asas dasar negara (Peri Kebangsaan dll) pada sidang pertama BPUPKI.",
-    image: "public/muh-yamin.jpg",
+    image: "/muh-yamin.jpg",
     quote: "Cita-cita persatuan Indonesia itu bukan omong kosong."
   },
   {
@@ -51,7 +51,7 @@ const allTokohData = [
     role: "Ahli Hukum Adat",
     shortDesc: "Pencetus Negara Integralistik.",
     description: "Arsitek UUD 1945 yang mengemukakan gagasan negara integralistik (paham kekeluargaan) pada sidang BPUPKI.",
-    image: "public/soepomo.jpg",
+    image: "/soepomo.jpg",
     quote: "-"
   },
   // GOLONGAN TUA
@@ -62,7 +62,7 @@ const allTokohData = [
     role: "Menlu RI Pertama",
     shortDesc: "Diplomat penengah Rengasdengklok.",
     description: "Menjamin proklamasi akan dilaksanakan untuk membebaskan Soekarno-Hatta. Turut menyusun kalimat pertama teks proklamasi.",
-    image: "public/soebardjo.jpg",
+    image: "/soebardjo.jpg",
     quote: "-"
   },
   // GOLONGAN MUDA
@@ -73,7 +73,7 @@ const allTokohData = [
     role: "Aktivis Menteng 31",
     shortDesc: "Pengusul penandatanganan naskah.",
     description: "Penculik Rengasdengklok yang mengusulkan agar teks proklamasi ditandatangani 'atas nama bangsa Indonesia' oleh Soekarno-Hatta.",
-    image: "public/soekarni.jpg",
+    image: "/soekarni.jpg",
     quote: "Revolusi harus dilaksanakan sekarang juga!"
   },
   {
@@ -83,7 +83,7 @@ const allTokohData = [
     role: "Tokoh Pemuda",
     shortDesc: "Pendesak proklamasi tanpa Jepang.",
     description: "Berani berdebat dengan Soekarno menuntut kemerdekaan dideklarasikan segera tanpa campur tangan Jepang.",
-    image: "public/wikana.jpg",
+    image: "/wikana.jpg",
     quote: "-"
   },
   {
@@ -93,7 +93,7 @@ const allTokohData = [
     role: "Pemimpin Pemuda",
     shortDesc: "Tokoh radikal penolak PPKI.",
     description: "Menolak proklamasi melalui PPKI karena dianggap badan buatan Jepang. Memimpin pengamanan saat proklamasi.",
-    image: "public/chaerul.jpg",
+    image: "/chaerul.jpg",
     quote: "-"
   },
   // JEPANG
@@ -104,7 +104,7 @@ const allTokohData = [
     role: "Perwira AL Jepang",
     shortDesc: "Penyedia rumah aman.",
     description: "Bersimpati pada Indonesia dan meminjamkan rumahnya untuk perumusan naskah proklamasi agar aman dari Angkatan Darat Jepang.",
-    image: "public/maeda.jpg",
+    image: "/maeda.jpg",
     quote: "-"
   },
   {
@@ -114,7 +114,7 @@ const allTokohData = [
     role: "Perdana Menteri Jepang",
     shortDesc: "Pemberi Janji Kemerdekaan.",
     description: "Perdana Menteri yang memberikan janji kemerdekaan 'di kemudian hari' bagi Indonesia pada tahun 1944.",
-    image: "public/koiso.jpg",
+    image: "/koiso.jpg",
     quote: "-"
   },
   // PETUGAS
@@ -125,7 +125,7 @@ const allTokohData = [
     role: "Pengibar Bendera",
     shortDesc: "Pengerek Sang Saka Merah Putih.",
     description: "Komandan PETA yang mengamankan lokasi dan menjadi pengerek bendera saat proklamasi.",
-    image: "public/latief.jpg",
+    image: "/latief.jpg",
     quote: "-"
   },
   {
@@ -135,7 +135,7 @@ const allTokohData = [
     role: "Pengibar Pendamping",
     shortDesc: "Penyiap tiang bendera.",
     description: "Menyiapkan tiang bendera bambu dan mendampingi Latief dalam pengibaran.",
-    image: "public/suhud.jpg",
+    image: "/suhud.jpg",
     quote: "-"
   },
   {
@@ -145,7 +145,7 @@ const allTokohData = [
     role: "Komposer",
     shortDesc: "Pencipta Indonesia Raya.",
     description: "Lagunya 'Indonesia Raya' menjadi lagu kebangsaan yang mengiringi pengibaran bendera.",
-    image: "public/supratman.jpg",
+    image: "/supratman.jpg",
     quote: "-"
   }
 ];

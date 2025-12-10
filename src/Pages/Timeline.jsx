@@ -101,16 +101,16 @@ const TimelineItem = ({ item, index }) => {
 // --- KOMPONEN UTAMA ---
 const ArticlesSection = ({ title }) => {
   const historyItems = [
-    { title: "Jepang masuk ke Indonesia", category: "1942", image: "public/jepang.jpg" },
-    { title: "Janji Koiso", category: "1944", image: "public/janji.jpg" },
-    { title: "Pembentukan BPUPKI", category: "1 Mar 1945", image: "public/bpupki.jpg" },
-    { title: "Sidang BPUPKI I", category: "29 Mei 1945", image: "public/sidang1.jpg" },
-    { title: "Sidang BPUPKI II", category: "10 Jul 1945", image: "public/sidang 2.jpg" },
-    { title: "Bom Hiroshima & Nagasaki", category: "6-9 Agu 1945", image: "public/bom.jpg" },
-    { title: "Jepang Menyerah", category: "15 Agu 1945", image: "public/menyerah.jpg" },
-    { title: "Rengasdengklok", category: "16 Agu 1945", image: "public/rengas.jpg" },
-    { title: "Perumusan Teks Proklamasi", category: "16 Agu 1945", image: "public/proklamasi.jpg" }, 
-    { title: "Proklamasi Kemerdekaan", category: "17 Agu 1945", image: "public/pembacaan.jpg" },
+    { title: "Jepang masuk ke Indonesia", category: "1942", image: "/jepang.jpg" },
+    { title: "Janji Koiso", category: "1944", image: "/janji.jpg" },
+    { title: "Pembentukan BPUPKI", category: "1 Mar 1945", image: "/bpupki.jpg" },
+    { title: "Sidang BPUPKI I", category: "29 Mei 1945", image: "/sidang1.jpg" },
+    { title: "Sidang BPUPKI II", category: "10 Jul 1945", image: "/sidang 2.jpg" },
+    { title: "Bom Hiroshima & Nagasaki", category: "6-9 Agu 1945", image: "/bom.jpg" },
+    { title: "Jepang Menyerah", category: "15 Agu 1945", image: "/menyerah.jpg" },
+    { title: "Rengasdengklok", category: "16 Agu 1945", image: "/rengas.jpg" },
+    { title: "Perumusan Teks Proklamasi", category: "16 Agu 1945", image: "/proklamasi.jpg" }, 
+    { title: "Proklamasi Kemerdekaan", category: "17 Agu 1945", image: "/pembacaan.jpg" },
   ];
 
   return (

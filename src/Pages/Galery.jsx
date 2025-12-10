@@ -71,7 +71,7 @@ const AudioPlayer = () => {
 
         <audio 
           ref={audioRef} 
-          src="public/proklamasi.mp3" 
+          src="/proklamasi.mp3" 
           onEnded={() => setIsPlaying(false)}
         />
       </div>
